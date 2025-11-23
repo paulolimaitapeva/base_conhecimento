@@ -1,0 +1,32 @@
+[
+   {
+        "nome":"Javascript",
+        "descrição":"Linguagem de programação interpretada de alto nível",
+        "ano":1995,
+        "link":"https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+    },
+    {
+        "nome": "Python",
+        "descrição": "Linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.",
+        "ano": 1991,
+        "link": "https://docs.python.org/pt-br/3/"
+    },
+    {
+        "nome": "Java",
+        "descrição": "Linguagem de programação orientada a objetos, multiplataforma, que é compilada para bytecode e executada por uma máquina virtual Java (JVM).",
+        "ano": 1995,
+        "link": "https://docs.oracle.com/en/java/"
+    },
+    {
+        "nome": "C#",
+        "descrição": "Linguagem de programação multiparadigma, de tipagem forte, desenvolvida pela Microsoft como parte da plataforma .NET.",
+        "ano": 2000,
+        "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+    },
+    {
+        "nome": "PHP",
+        "descrição": "Linguagem de script open-source de uso geral, muito utilizada e especialmente adequada para o desenvolvimento web e que pode ser embutida dentro do HTML.",
+        "ano": 1995,
+        "link": "https://www.php.net/manual/pt_BR/"
+    }
+]
